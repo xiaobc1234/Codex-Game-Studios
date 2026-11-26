@@ -1,0 +1,17 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 -c \"import runpy; from pathlib import Path; p = next((d for d in (Path.cwd(), *Path.cwd().parents) if (d / '.git').exists()), None); p and (p / 'codex-studio/session_start.py').is_file() and runpy.run_path(str(p / 'codex-studio/session_start.py'), run_name='__main__')\"",
+            "commandWindows": "py -3 -c \"import runpy; from pathlib import Path; p = next((d for d in (Path.cwd(), *Path.cwd().parents) if (d / '.git').exists()), None); p and (p / 'codex-studio/session_start.py').is_file() and runpy.run_path(str(p / 'codex-studio/session_start.py'), run_name='__main__')\"",
+            "timeout": 25,
+            "statusMessage": "Reading studio settings"
+          }
+        ]
+      }
+    ]
+  }
+}

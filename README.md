@@ -103,7 +103,21 @@ clutter, not evidence.
 
 ## Getting Started
 
-### Prerequisites
+### Codex quick start
+
+1. Install Codex, Git, Bash, and Python 3.11+. Use Git Bash on Windows.
+2. Open this fork's repository root in the Codex app or run `codex` there.
+   Trust the project to load the studio's custom agents.
+3. Enter `$start` for guided setup, `$prototype a game about landing a paper
+   plane` for a playable sketch, or `$next-step` to resume an existing project.
+
+The same checkout supports Claude Code and shares the studio workflows and
+`project.yaml` across both runtimes.
+See the [Codex setup and upstream update guide](docs/CODEX.md) for details.
+
+### Claude Code
+
+#### Prerequisites
 
 - [Git](https://git-scm.com/)
 - [Claude Code](https://code.claude.com/docs/en/setup) — the native installer is recommended (`npm install -g @anthropic-ai/claude-code` also works, on Node.js 22+)
@@ -114,7 +128,7 @@ clutter, not evidence.
 
 Hooks fail gracefully if optional tools are missing — you just lose validation — with one deliberate exception: a commit that stages data JSON is blocked when there is no Python to validate it.
 
-### Setup
+#### Setup
 
 1. **Clone or use as template**:
    ```bash

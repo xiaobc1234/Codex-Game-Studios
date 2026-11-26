@@ -1,0 +1,3 @@
+# A studio specialist can delegate to an engine sub-specialist.
+[agents]
+max_depth = 2
